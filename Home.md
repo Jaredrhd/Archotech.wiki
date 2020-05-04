@@ -27,10 +27,10 @@ Please visit Taiga for a more complete Wiki
 # Links
 
 Travis-CI
-https://travis-ci.org
+https://travis-ci.org/github/Jaredrhd/Archotech
 
 Taiga
-https://taiga.io
+https://tree.taiga.io/project/jaredrhd-archotech/wiki/home
 
 Coveralls
-https://coveralls.io
+https://coveralls.io/github/Jaredrhd/Archotech
