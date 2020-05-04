@@ -22,6 +22,8 @@ latest (master branch) - github.com/Jaredrhd/Archotech
 
 unzip it into the question/type folder, and then rename the new folder to logicgate if not already that.
 
+Please visit Taiga for a more complete Wiki
+
 # Links
 
 Travis-CI
