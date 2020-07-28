@@ -1,9 +1,10 @@
 # Welcome to the Archotech wiki!
 
-## Logic Gate
+## Logic Gates
 
-Logic Gate plugin is a plugin that allows users to drag and drop logic gates onscreen and create a circuit that should match an output created by a lecturer:
-Features
+Logic Gate plugin is a plugin that allows users to drag and drop logic gates onscreen and create a circuit that should match an output created by a lecturer.
+
+Features:
 
 A lecturer should be able to type a question into a text-box for the student to answer
 A lecturer should be able to assign an output to a question (ie the answer for the question)
@@ -23,6 +24,11 @@ latest (master branch) - github.com/Jaredrhd/Archotech
 unzip it into the question/type folder, and then rename the new folder to logicgate if not already that.
 
 Please visit Taiga for a more complete Wiki
+
+## Trees
+Trees plugin is a plugin that allows users to create a tree question onscreen and have a student answer questions on it.
+
+Features:
 
 # Links
 
